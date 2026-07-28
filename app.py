@@ -426,4 +426,3 @@ if generate:
         """
     )
 
-generate = st.button("Generate Report")
