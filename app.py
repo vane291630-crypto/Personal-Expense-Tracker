@@ -101,6 +101,8 @@ for i in range(number):
     expense_names.append(name)
     expense_amounts.append(amount)
 
+generate = st.button("Generate Report")
+
 # ==========================================================
 # PART 2 - ANALYSIS
 # ==========================================================
